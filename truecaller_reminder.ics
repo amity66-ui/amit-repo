@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude Code//Reminder//HE
+BEGIN:VEVENT
+UID:truecaller-expiry-reminder-20260518@amit-repo
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260519
+SUMMARY:תפוגת תכנית Truecaller מחר
+DESCRIPTION:תכנית Truecaller פגה מחר (19.5.26) — יש לחדש או לבטל.
+BEGIN:VALARM
+TRIGGER:-PT0M
+ACTION:DISPLAY
+DESCRIPTION:תזכורת - תפוגת Truecaller מחר!
+END:VALARM
+END:VEVENT
+END:VCALENDAR
